@@ -36,4 +36,6 @@ The satellite signal by default reads from USART1 (Main Port), which will be sha
 The OpenLog module need to connect to the Main Port for data storage. 3 wires (GND, VCC, TX) should connect to the OpenLog (GND, VCC, *RX*). If Main Port is shared by OpenLog and DSM2 satellite, only one baud rate can run (115200, since the satellite runs on that)
 
 ## USB:
-The USB port can be used to monitor real-time data. The USB is emulated as a CDC device, by using a Serial Monitor, you should be able to see the sampled data.
+The USB port can be used to monitor real-time data. The USB is emulated as a CDC device, by using a Serial Monitor, you should be able to see the sampled data. 
+*PWM input must keep connected, otherwise the processor keep resetting by watchdog and USB won't work. Read [Fault]*
+![USB-CDC](https://github.com/gongtao0607/BlackboxCC3D/raw/master/Docs/USB%CDC.PNG)
