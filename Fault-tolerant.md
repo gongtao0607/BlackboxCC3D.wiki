@@ -1,4 +1,9 @@
-A watchdog is set in the processor. It times out every 20ms, and is feed by PWM output.
+Safety is the very first consideration during the development. Safety means the PWM signal always pass-though as fast as possible, and always reliable. The following strategies are used:
+* The PWM/RPM pass-though functions are initialized at very first moment after power up.
+* The PWM/RPM signal input has a highest preemption priority. (PWM signal preempt any other interrupt, and no interrupt can preempt PWM signal)
+* A watchdog function guarantees the program runs good. If anything that prevent PWM signal processing for 20ms, the watchdog resets the processor.
+
+The watchdog times out every 20ms, and is feed by any PWM output.
 
 The watchdog will reset the processor, if:
 
