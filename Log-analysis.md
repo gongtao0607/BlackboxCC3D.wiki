@@ -23,7 +23,7 @@ The channels are:
 
 We know during a pitch pump, the governor increases the throttle because of RPM drop (or a throttle curve feed forward). The. So the channels we are interested are: Tail servo; Throttle output; Yaw Integral; and Collective Pitch (where we identify a pitch pump). They are marked *Italic* in the list.
 
-From the plot we can tell, at the beginning of a pitch pump, everything is good. There's even a slight bit over correction (too high collective-tail precomp). However after tail servo runs to maximum value, the tail yaw another direction, around 20 degree. So we now know the problem is the limitation from the tail: too much torque and the full travel of the tail is not enough.
+From the plot we can tell, at the beginning of a pitch pump, everything is good. There's even a slight bit over correction (too high collective-tail precomp). However after tail servo runs to maximum value, the tail yaw another direction, around 20 degree. So we now know the problem is the limitation from the tail: too much torque and the full travel of the tail is not enough. The plot also shows a too-high P gain
 
 Solution:
 * Reduce pitch addition in governor (can cause RPM drop). In my case, that's to make the throttle curve less steep
