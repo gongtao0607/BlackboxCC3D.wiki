@@ -8,6 +8,8 @@ Happy tuning
 
 [Log parse](https://github.com/gongtao0607/BlackboxCC3D/wiki/Log-parse)
 
+[Log analysis](https://github.com/gongtao0607/BlackboxCC3D/wiki/Log-analysis)
+
 [Real-Time-data](https://github.com/gongtao0607/BlackboxCC3D/wiki/Real-Time-data)
 
 [Fault-tolerant](https://github.com/gongtao0607/BlackboxCC3D/wiki/Fault-tolerant)
