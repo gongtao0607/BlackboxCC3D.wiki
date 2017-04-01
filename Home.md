@@ -1,4 +1,4 @@
-Welcome to the BlackboxCC3D wiki!
+Welcome to the BlackboxCC3D project!
 
 Happy tuning
 
