@@ -1,4 +1,4 @@
-* Download the BlackboxCC3D-OPFW.bin
+* Download the Bin\BlackboxCC3D-OPFW.bin
 * In LibrePilot-GCS (or OpenPilot-GCS), go to "Firmware" tab
 * Press "Rescue" and connect USB
 * Open BlackboxCC3D-OPFW.bin, check "You know what you're doing", and press "Flash"
