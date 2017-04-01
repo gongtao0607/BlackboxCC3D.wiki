@@ -6,6 +6,8 @@ Happy tuning
 
 [Wiring](https://github.com/gongtao0607/BlackboxCC3D/wiki/Wiring)
 
+[Log parse](https://github.com/gongtao0607/BlackboxCC3D/wiki/Log-parse)
+
 [Real-Time-data](https://github.com/gongtao0607/BlackboxCC3D/wiki/Real-Time-data)
 
 [Fault-tolerant](https://github.com/gongtao0607/BlackboxCC3D/wiki/Fault-tolerant)
