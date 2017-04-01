@@ -6,6 +6,7 @@ Safety is the very first consideration during the development. Safety means the 
 
 The watchdog times out every 20ms, and is feed by any PWM output. It reset the processor, if:
 
-**No PWM (output) edge flip for 20ms**
+**No PWM (output) edge flip for 20ms, and**
+**No USB connection to a PC**
 
 If no PWM is detected in the input, there will be no output, and thus the watchdog will trigger and keep resetting the processor (until PWM input is connected)
