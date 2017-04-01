@@ -1,6 +1,6 @@
 # Connection
 ## Overall Diagram:
-![Wiring](https://github.com/gongtao0607/BlackboxCC3D/raw/master/Docs/Connection.jpg)
+![Wiring of a CC3D Atom](https://github.com/gongtao0607/BlackboxCC3D/raw/master/Docs/Connection.jpg)
 ```
 DSM2 Satellite   OpenLog
       |             |
