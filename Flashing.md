@@ -4,4 +4,4 @@
 * Open BlackboxCC3D-OPFW.bin, check "You know what you're doing", and press "Flash"
 * Now you have BlackboxCC3D firmware running as application of OpenPilot bootloader
 
-* If you want to recover original OpenPilot/LibrePilot firmware, follow the same procedure but select OpenPilot opfw firmware file.
+* If you want to revert to original OpenPilot/LibrePilot firmware, follow the same procedure but select OpenPilot opfw firmware file.
