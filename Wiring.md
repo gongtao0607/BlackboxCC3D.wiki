@@ -6,7 +6,9 @@ DSM2 Satellite   OpenLog
       |             |
       |-------------|
       |             |
-  FBL_GYRO --- BlackboxCC3D -- Servo/ESC
+      |       BlackboxCC3D -- Servo/ESC/RPM Sensor
+      |             |
+  FBL_GYRO----------|
 ```
 ## PWM/RPM signals:
 ```
