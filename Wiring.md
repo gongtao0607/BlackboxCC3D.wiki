@@ -24,9 +24,7 @@ DSM2 Satellite   OpenLog
 *Note that the pass-through direction for S6 is reversed, since the RPM signal usually send from a male type connector (RPM sensor), to a female type connector (gyro RPM sensor port). Also remember only S1 IN and S1-6 OUTs have power connectors.*
 
 ## DSM2 satellite:
-The BlackboxCC3D can either share the satellite with FBL gyro, or use a dedicated one.
-* Shared:
-Connect only the RX wire of Main/Flexi Port to a satellite signal. (Make a joint cable). No other wires are required if the BlackboxCC3D is already connect to the FBL gyro. (If not, connect the ground wire)
+Connect only the RX wire of Main Port to a satellite signal. (Make a joint cable).
 ```
 Satellite ------- (-) FBL Gyro
           ------- (+)
@@ -35,13 +33,9 @@ Satellite ------- (-) FBL Gyro
         BlackboxCC3D
 ```
 ![Wiring](https://github.com/gongtao0607/BlackboxCC3D/raw/master/Docs/Satellite%20Y%20cable.jpg)
-* Dedicated:
-You need to make a voltage regulator cable since the satellite runs at 3.3V
-
-The satellite signal by default reads from USART1 (Main Port), which will be shared by the OpenLog (since we only TX to OpenLog), or can be configured to USART3 (Flexi Port), by modify the source code. Running to Main Port is easier for a shared connection wiring, while the the Flexi Port is easier for a dedicated connection wiring.
 
 ## OpenLog:
-The OpenLog module need to connect to the Main Port for data storage. 3 wires (GND, VCC, TX) should connect to the OpenLog (GND, VCC, *RX*). If Main Port is shared by OpenLog and DSM2 satellite, only one baud rate can run (115200, since the satellite runs on that)
+The OpenLog module need to connect to the Main Port for data storage. 3 wires (GND, VCC, TX) should connect to the OpenLog (GND, VCC, *RX*). The RX wire of the Main Port, however, should connect to the satellite receiver.
 
 ## USB:
 The USB port can be used to monitor real-time data. The USB is emulated as a CDC device, by using a Serial Monitor, you should be able to see the sampled data. 
