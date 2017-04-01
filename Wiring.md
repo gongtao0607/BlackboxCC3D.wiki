@@ -37,5 +37,5 @@ The OpenLog module need to connect to the Main Port for data storage. 3 wires (G
 
 ## USB:
 The USB port can be used to monitor real-time data. The USB is emulated as a CDC device, by using a Serial Monitor, you should be able to see the sampled data. 
-*PWM input must keep connected, otherwise the processor keep resetting by watchdog and USB won't work. Read [Fault]*
-![USB-CDC](https://github.com/gongtao0607/BlackboxCC3D/raw/master/Docs/USB%CDC.PNG)
+*PWM input must keep connected, otherwise the processor keep resetting by watchdog and USB won't work. Read [Fault-tolerant](https://github.com/gongtao0607/BlackboxCC3D/wiki/Fault-tolerant)*
+![USB-CDC](https://github.com/gongtao0607/BlackboxCC3D/raw/master/Docs/USB%20CDC.PNG)
