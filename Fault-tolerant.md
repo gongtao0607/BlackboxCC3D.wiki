@@ -3,10 +3,8 @@ Safety is the very first consideration during the development. Safety means the 
 * The PWM/RPM signal input has a highest preemption priority. (PWM signal preempt any other interrupt, and no interrupt can preempt PWM signal)
 * A watchdog function guarantees the program runs good. If anything that prevent PWM signal processing for 20ms, the watchdog resets the processor.
 
-The watchdog times out every 20ms, and is feed by any PWM output.
+The watchdog times out every 20ms, and is feed by any PWM output. It reset the processor, if:
 
-The watchdog will reset the processor, if:
+**No PWM (output) edge flip for 20ms**
 
-**No PWM sends out during 20ms**
-
-If no PWM is detected in the input, there will be no output, thus the watchdog will trigger and keep resetting the processor (until PWM input is connected)
+If no PWM is detected in the input, there will be no output, and thus the watchdog will trigger and keep resetting the processor (until PWM input is connected)
