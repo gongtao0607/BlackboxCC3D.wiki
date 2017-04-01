@@ -1,7 +1,13 @@
 # Connection
 ## Overall Diagram:
 ![Wiring](https://github.com/gongtao0607/BlackboxCC3D/raw/master/Docs/Connection.jpg)
-
+```
+DSM2 Satellite   OpenLog
+      |             |
+      |-------------|
+      |             |
+  FBL_GYRO --- BlackboxCC3D -- Servo/ESC
+```
 ## PWM/RPM signals:
 ```
 (FBL GYRO)  ((RX Port)  (Output Port))  (Servo/ESC/Sensor)
