@@ -1,5 +1,5 @@
 # Connection
-##Overall Diagram:
+## Overall Diagram:
 ![Wiring](https://github.com/gongtao0607/BlackboxCC3D/raw/master/Docs/Connection.jpg)
 
 ## PWM/RPM signals:
