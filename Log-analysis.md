@@ -19,7 +19,7 @@ The channels are:
 * *TX Channel Collective*
 * TX Channel Governor present (target RPM)
 
-![Tuning Case](https://github.com/gongtao0607/BlackboxCC3D/raw/master/Docs/Tuning%20Case%201%20Noted.PNG)
+![Tuning Case](https://github.com/gongtao0607/BlackboxCC3D/raw/master/Docs/Tuning%20Case%201%20Noted.png)
 
 We know during a pitch pump, the governor increases the throttle because of RPM drop (or a throttle curve feed forward). The. So the channels we are interested are: Tail servo; Throttle output; Yaw Integral; and Collective Pitch (where we identify a pitch pump). They are marked *Italic* in the list.
 
