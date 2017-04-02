@@ -28,4 +28,5 @@ From the plot we can tell, at the beginning of a pitch pump, everything is good.
 Solution:
 * Reduce pitch addition in governor (can cause RPM drop). In my case, that's to make the throttle curve less steep
 * Optimize tail: squeeze little space of travel limit and mechanical limit
-* Increase headspeed, which also gives me a stronger tail.
+* Increase headspeed, which gives me a stronger tail.
+* Use larger tail blade, also a stronger tail
