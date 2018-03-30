@@ -2,11 +2,11 @@ Welcome to the BlackboxCC3D project!
 
 Happy tuning
 
-(1) [Flashing](https://github.com/gongtao0607/BlackboxCC3D/wiki/Flashing)
+[Step.1 Flash your CC3D](https://github.com/gongtao0607/BlackboxCC3D/wiki/Flashing)
 
-(2) [Wiring](https://github.com/gongtao0607/BlackboxCC3D/wiki/Wiring)
+[Step.2 Wiring your BlackboxCC3D](https://github.com/gongtao0607/BlackboxCC3D/wiki/Wiring)
 
-(3) [Log parse](https://github.com/gongtao0607/BlackboxCC3D/wiki/Log-parse)
+[Step.3 Log parse](https://github.com/gongtao0607/BlackboxCC3D/wiki/Log-parse)
 
 [Log analysis](https://github.com/gongtao0607/BlackboxCC3D/wiki/Log-analysis)
 
